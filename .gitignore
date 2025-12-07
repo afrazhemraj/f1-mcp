@@ -1,0 +1,26 @@
+# PyCharm / JetBrains
+.idea/
+*.iml
+shelf/
+.idea/workspace.xml
+httpRequests/
+dataSources/
+dataSources.local.xml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Environments
+venv/
+.env/
+*.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
